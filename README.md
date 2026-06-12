@@ -1,3 +1,6 @@
+
+<img width="2560" height="1440" alt="banner png" src="https://github.com/user-attachments/assets/e79ae285-cc10-4c9d-98b9-09301c6693af" />
+
 # 👋 Hi, I'm Suryakanta Sahoo
 
 💻 B.Tech CSE Student  
